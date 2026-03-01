@@ -1,0 +1,19 @@
+# RemoteCam - Webcam Media Remote + Air-Mouse
+# Python 3.11+
+
+# Core
+numpy>=1.24.0,<2.0.0
+opencv-python>=4.8.0
+
+# El takibi
+mediapipe>=0.10.0
+
+# Input / Output
+pynput>=1.7.6
+pycaw>=20230407
+
+# UI
+PySide6>=6.5.0
+
+# Packaging (exe yapmak için)
+pyinstaller>=6.0.0
