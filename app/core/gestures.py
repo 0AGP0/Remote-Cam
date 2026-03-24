@@ -80,7 +80,7 @@ def smooth_landmarks(
 
     out = (alpha * prev + (1.0 - alpha) * landmarks).astype(np.float32)
     if outlier_threshold > 0:
-        alpha_strong = 0.88
+        alpha_strong = 0.72
         for i in range(landmarks.shape[0]):
             d = float(np.linalg.norm(landmarks[i] - prev[i]))
             if d > outlier_threshold:
